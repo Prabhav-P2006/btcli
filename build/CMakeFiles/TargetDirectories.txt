@@ -1,0 +1,3 @@
+/home/prabhav/btcli/build/CMakeFiles/btcli.dir
+/home/prabhav/btcli/build/CMakeFiles/edit_cache.dir
+/home/prabhav/btcli/build/CMakeFiles/rebuild_cache.dir

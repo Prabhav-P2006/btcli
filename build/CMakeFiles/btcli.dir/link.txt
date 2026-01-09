@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/btcli.dir/main.cpp.o -o btcli  -lsdbus-c++ 
